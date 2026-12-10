@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Target Information | ColdBox</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <h2>🛡 ColdBox</h2>
+            <a href="dashboard.html">🏠 Dashboard</a>
+            <a href="target.html" class="active">🎯 Target</a>
+            <a href="assessment.html">🔍 Assessment</a>
+            <a href="findings.html">⚠️ Findings</a>
+            <a href="report.html">📄 Reports</a>
+            <a href="about.html">ℹ️ About</a>
+        </aside>
+
+        <main class="main-content">
+            <h1>Target Information</h1>
+            <p>Enter a name for your authorized practice lab.</p>
+
+            <div class="form-card">
+                <form id="targetForm">
+                    <label>Lab Name</label>
+                    <input type="text" id="targetName"
+                        placeholder="Example: My Practice Lab" required>
+
+                    <label>Lab URL (optional)</label>
+                    <input type="url" id="targetUrl"
+                        placeholder="https://example.com">
+
+                    <button class="btn" type="submit">
+                        Save Target
+                    </button>
+                </form>
+                <p id="targetMessage"></p>
+            </div>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
