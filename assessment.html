@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment | ColdBox</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <h2>🛡 ColdBox</h2>
+            <a href="dashboard.html">🏠 Dashboard</a>
+            <a href="target.html">🎯 Target</a>
+            <a href="assessment.html" class="active">🔍 Assessment</a>
+            <a href="findings.html">⚠️ Findings</a>
+            <a href="report.html">📄 Reports</a>
+            <a href="about.html">ℹ️ About</a>
+        </aside>
+
+        <main class="main-content">
+            <h1>Security Assessment</h1>
+            <p>Run the sample educational assessment.</p>
+
+            <div class="card">
+                <h2>Assessment Modules</h2>
+                <p>🔐 Authentication Security Awareness</p>
+                <p>🌐 HTTPS Configuration Awareness</p>
+                <p>🧩 Input Validation Awareness</p>
+                <p>🛡️ Security Header Awareness</p>
+
+                <button class="btn" id="runAssessment">
+                    Run Demo Assessment
+                </button>
+
+                <div class="progress-container">
+                    <div id="progressBar"></div>
+                </div>
+                <p id="assessmentStatus">Waiting to start...</p>
+            </div>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
