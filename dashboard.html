@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | ColdBox</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <h2>🛡 ColdBox</h2>
+            <a href="dashboard.html" class="active">🏠 Dashboard</a>
+            <a href="target.html">🎯 Target</a>
+            <a href="assessment.html">🔍 Assessment</a>
+            <a href="findings.html">⚠️ Findings</a>
+            <a href="report.html">📄 Reports</a>
+            <a href="about.html">ℹ️ About</a>
+            <a href="index.html">🚪 Home</a>
+        </aside>
+
+        <main class="main-content">
+            <h1>Security Dashboard</h1>
+            <p>Welcome to your ColdBox Security Lab.</p>
+
+            <div class="stats">
+                <div class="stat-card purple">
+                    <h3>Assessment Status</h3>
+                    <h2 id="statusCount">Ready</h2>
+                </div>
+                <div class="stat-card blue">
+                    <h3>Target</h3>
+                    <h2 id="targetCount">Not Set</h2>
+                </div>
+                <div class="stat-card green">
+                    <h3>Findings</h3>
+                    <h2 id="findingCount">0</h2>
+                </div>
+            </div>
+
+            <div class="card dashboard-card">
+                <h2>Welcome to ColdBox Security</h2>
+                <p>
+                    This dashboard provides access to educational
+                    security assessments and sample vulnerability reports.
+                </p>
+                <a href="target.html" class="btn">Start Assessment →</a>
+            </div>
+
+            <div class="card">
+                <h2>Project Modules</h2>
+                <p>1. Target Information</p>
+                <p>2. Security Assessment</p>
+                <p>3. Vulnerability Findings</p>
+                <p>4. Security Report</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
