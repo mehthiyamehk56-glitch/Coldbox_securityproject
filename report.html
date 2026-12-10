@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports | ColdBox</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <h2>🛡 ColdBox</h2>
+            <a href="dashboard.html">🏠 Dashboard</a>
+            <a href="target.html">🎯 Target</a>
+            <a href="assessment.html">🔍 Assessment</a>
+            <a href="findings.html">⚠️ Findings</a>
+            <a href="report.html" class="active">📄 Reports</a>
+            <a href="about.html">ℹ️ About</a>
+        </aside>
+
+        <main class="main-content">
+            <h1>Security Report</h1>
+
+            <div class="card">
+                <h2>Assessment Summary</h2>
+                <p><strong>Project:</strong> ColdBox Security</p>
+                <p><strong>Target:</strong> <span id="reportTarget">Not Set</span></p>
+                <p><strong>Status:</strong> <span id="reportStatus">Not Started</span></p>
+                <p><strong>Report Type:</strong> Educational Demo</p>
+                <p><strong>Findings:</strong> Sample security observations</p>
+
+                <button class="btn" id="downloadReport">
+                    Download Report
+                </button>
+            </div>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
